@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Axios -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div class="weather-card">
+        <h2>🌤 Weather App</h2>
+
+        <form id="form">
+            <input type="text" placeholder="Enter city name" id="city" required>
+            <button>Search</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="weather.js"></script>
+</body>
+
+</html>
